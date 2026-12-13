@@ -25,3 +25,7 @@ It is base on the AIUB Gymnasium and it's work.
    - Alternatively, you can simply press the "Auto-Start.bat" file for a quick run. (Self-explianatory).
 
 Thank you for visiting our project! :3
+
+## My role
+
+I led the team and helped build AIUB-FITNESS-ZONE at AIUB. See the [original team repository](https://github.com/AIUBCodeArchives/AIUB-FITNESS-ZONE) for the project history and contributor credits.
